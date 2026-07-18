@@ -1,0 +1,72 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Editors
+*~
+*.swp
+*.swo
+*.tmp
+.idea/
+.vscode/
+*.code-workspace
+
+# Language build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution/build folders
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Generated files
+*.aux
+*.toc
+*.log
+*.out
+
+# Backup files
+*.bak
+*.old
+
+# IDE / editor project files
+*.cbp
+*.depend
+*.layout
+.classpath
+.project
+.settings/
+
+# Build / binary dirs
+bin/
+
+# Archive files not tracked as source
+*.zip
+
+# Ignore node_modules if present
+node_modules/
