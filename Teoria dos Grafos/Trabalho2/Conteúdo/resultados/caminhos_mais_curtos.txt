@@ -1,0 +1,64 @@
+Arquivo: Conteúdo/trab2grafo_1.txt
+Distância entre os vértices 1 e 10: 19.0
+Caminho mais curto:
+1 -> 100 -> 17 -> 8 -> 67 -> 10
+Distância entre os vértices 1 e 100: 12.0
+Caminho mais curto:
+1 -> 100
+
+Arquivo: Conteúdo/trab2grafo_2.txt
+Distância entre os vértices 1 e 10: 2.0
+Caminho mais curto:
+1 -> 52 -> 10
+Distância entre os vértices 1 e 100: 2.0
+Caminho mais curto:
+1 -> 144 -> 100
+Distância entre os vértices 1 e 1000: 2.0
+Caminho mais curto:
+1 -> 874 -> 1000
+
+Arquivo: Conteúdo/trab2grafo_3.txt
+Distância entre os vértices 1 e 10: 26.0
+Caminho mais curto:
+1 -> 2 -> 3 -> 7739 -> 3782 -> 8405 -> 7014 -> 10
+Distância entre os vértices 1 e 100: 29.0
+Caminho mais curto:
+1 -> 2 -> 3 -> 7739 -> 3782 -> 3259 -> 100
+Distância entre os vértices 1 e 1000: 33.0
+Caminho mais curto:
+1 -> 2 -> 3 -> 7739 -> 3782 -> 83 -> 2265 -> 1995 -> 8244 -> 1541 -> 1001 -> 1000
+Distância entre os vértices 1 e 10000: 12.0
+Caminho mais curto:
+1 -> 10000
+
+Arquivo: Conteúdo/trab2grafo_4.txt
+Distância entre os vértices 1 e 10: 27.0
+Caminho mais curto:
+1 -> 2 -> 40954 -> 6638 -> 24142 -> 5438 -> 5437 -> 30631 -> 18082 -> 9 -> 10
+Distância entre os vértices 1 e 100: 19.0
+Caminho mais curto:
+1 -> 2 -> 30823 -> 31610 -> 13545 -> 49238 -> 35624 -> 39086 -> 21397 -> 99 -> 100
+Distância entre os vértices 1 e 1000: 36.0
+Caminho mais curto:
+1 -> 2 -> 40954 -> 9187 -> 46430 -> 48174 -> 42945 -> 43820 -> 36655 -> 19057 -> 1002 -> 1001 -> 1000
+Distância entre os vértices 1 e 10000: 17.0
+Caminho mais curto:
+1 -> 2 -> 40954 -> 9187 -> 44780 -> 30421 -> 15094 -> 28332 -> 10000
+
+Arquivo: Conteúdo/trab2grafo_5.txt
+Distância entre os vértices 1 e 10: 56.0
+Caminho mais curto:
+1 -> 100000 -> 99999 -> 99998 -> 92827 -> 24681 -> 49217 -> 86633 -> 23787 -> 19564 -> 82822 -> 24916 -> 79294 -> 79095 -> 35948 -> 30951 -> 30952 -> 30953 -> 70778 -> 10
+Distância entre os vértices 1 e 100: 48.0
+Caminho mais curto:
+1 -> 100000 -> 99999 -> 99998 -> 5098 -> 15254 -> 70965 -> 45051 -> 13678 -> 79705 -> 85645 -> 12152 -> 12151 -> 94349 -> 100
+Distância entre os vértices 1 e 1000: 49.0
+Caminho mais curto:
+1 -> 100000 -> 99999 -> 99998 -> 5098 -> 15254 -> 23575 -> 7300 -> 96904 -> 96903 -> 56757 -> 17388 -> 17389 -> 57543 -> 95359 -> 999 -> 1000
+Distância entre os vértices 1 e 10000: 94.0
+Caminho mais curto:
+1 -> 100000 -> 99999 -> 99998 -> 5098 -> 15254 -> 23575 -> 7300 -> 91801 -> 72212 -> 72213 -> 24567 -> 78009 -> 78010 -> 16066 -> 9993 -> 9994 -> 9995 -> 9996 -> 9997 -> 9998 -> 9999 -> 10000
+Distância entre os vértices 1 e 100000: 15.0
+Caminho mais curto:
+1 -> 100000
+

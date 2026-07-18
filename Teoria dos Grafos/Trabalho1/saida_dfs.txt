@@ -1,0 +1,10 @@
+Vertex 1, Parent: -1, Level: 0
+Vertex 2, Parent: -1, Level: None
+Vertex 3, Parent: -1, Level: None
+Vertex 4, Parent: -1, Level: None
+Vertex 5, Parent: -1, Level: None
+Vertex 6, Parent: -1, Level: None
+Vertex 7, Parent: -1, Level: None
+Vertex 8, Parent: -1, Level: None
+Vertex 9, Parent: -1, Level: None
+Vertex 10, Parent: -1, Level: None

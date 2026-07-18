@@ -1,0 +1,6 @@
+Vertex 1, Parent: -1, Level: 0
+Vertex 83, Parent: 1, Level: 1
+Vertex 235, Parent: 83, Level: 2
+Vertex 159, Parent: 235, Level: 3
+Vertex 57, Parent: 159, Level: 4
+Vertex 100, Parent: 57, Level: 5

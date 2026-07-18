@@ -1,0 +1,4 @@
+Vertex 1, Parent: -1, Level: 0
+Vertex 19, Parent: 1, Level: 1
+Vertex 29, Parent: 19, Level: 2
+Vertex 10000, Parent: 29, Level: 3

@@ -1,0 +1,9 @@
+Vertex 1, Parent: -1, Level: 0
+Vertex 44, Parent: 1, Level: 1
+Vertex 2978, Parent: 44, Level: 2
+Vertex 37374, Parent: 2978, Level: 3
+Vertex 845, Parent: 37374, Level: 4
+Vertex 851, Parent: 845, Level: 5
+Vertex 67757, Parent: 851, Level: 6
+Vertex 9999, Parent: 67757, Level: 7
+Vertex 10000, Parent: 9999, Level: 8

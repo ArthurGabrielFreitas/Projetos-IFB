@@ -1,0 +1,46 @@
+AdjacencyMatrix
+# Exemplo de uso:
+if __name__ == "__main__":
+    # my_graph = AdjacencyMatrix(0)  # Inicializa com 0 vértices
+    #
+    # # Carrega o grafo a partir de um arquivo
+    # my_graph.load_graph_from_file('grafo.txt')
+    #
+    # # Imprime a matriz de adjacência
+    # # my_graph.print_adj_matrix()
+    #
+    # my_graph.write_graph_to_file('resultado_matriz.txt')
+
+    graph = AdjacencyMatrix(0)
+    graph.load_graph_from_file("grafo.txt")
+    # graph.print_adj_matrix()
+    graph.bfs(5, 9, "saida_bfs.txt")
+    # graph.dfs(8, "saida_dfs.txt")
+
+AdjacencyList
+# Exemplo de uso:
+# graph = AdjacencyList()
+# graph.load_graph_from_file("Trab1/grafo.txt")
+# max_min_degree = graph.calculate_degree()
+# print(f"Quantidade de vértices: {graph.num_edges}")
+# print(f"Vértice de maior grau: {max_min_degree[0]}\nMaior grau: {max_min_degree[1]}")
+# print(f"Vértice de menor grau: {max_min_degree[2]}\nMenor grau: {max_min_degree[3]}")
+# memory_used = graph.memory_usage()
+# print(f"Memória utilizada pela matriz de adjacência: {memory_used} bytes")
+# graph.bfs(1, 9, "saida_bfs_lista.txt")  # Inicial (raiz) e final (folha) informados
+
+# Exemplo de uso para calcular o tempo:
+# list_execution_time = measure_bfs_time("Trab1/collaboration_graph.txt", 1, 70120)
+# print(f"Tempo de execução para AdjacencyList: {list_execution_time} segundos")
+
+WeightedGraph
+# Exemplo de uso:
+# weighted_graph = WeightedGraph()
+# weighted_graph.load_graph_from_file("Conteúdo/trab2grafo_1.txt")
+# # weighted_graph.dijkstra(1, 3, "caminho_curto.txt")
+#
+# # distance, path = weighted_graph.shortest_path(1, 55)
+# #
+# # print(f"Distância entre os vértices 1 e 55: {distance}")
+# # print(f"Caminho mais curto: {path}")
+# # Encontrar a distância e o caminho mais curto entre os vértices 1 e 3

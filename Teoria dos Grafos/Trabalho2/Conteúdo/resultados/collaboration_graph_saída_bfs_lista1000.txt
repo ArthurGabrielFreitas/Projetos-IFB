@@ -1,0 +1,10 @@
+Vertex 1, Parent: -1, Level: 0
+Vertex 83, Parent: 1, Level: 1
+Vertex 235, Parent: 83, Level: 2
+Vertex 234, Parent: 235, Level: 3
+Vertex 35232, Parent: 234, Level: 4
+Vertex 4162, Parent: 35232, Level: 5
+Vertex 56611, Parent: 4162, Level: 6
+Vertex 69765, Parent: 56611, Level: 7
+Vertex 63508, Parent: 69765, Level: 8
+Vertex 1000, Parent: 63508, Level: 9

@@ -1,0 +1,2 @@
+Vertex 1, Parent: -1, Level: 0
+Vertex 100, Parent: 1, Level: 1
